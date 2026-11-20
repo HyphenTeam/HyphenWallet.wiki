@@ -1,0 +1,1 @@
+**Hyphen documentation** · [Protocol and node](https://github.com/HyphenTeam/Hyphen/wiki) · [Miner](https://github.com/HyphenTeam/HyphenMiner/wiki) · [Pool](https://github.com/HyphenTeam/HyphenPool/wiki) · [Wallet](https://github.com/HyphenTeam/HyphenWallet/wiki) · [Security reporting](https://github.com/HyphenTeam/Hyphen/blob/main/SECURITY.md)
