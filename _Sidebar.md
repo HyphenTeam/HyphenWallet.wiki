@@ -13,10 +13,8 @@
 ### Consensus and payments
 
 - [Consensus profiles](https://github.com/HyphenTeam/HyphenWallet/wiki/Consensus-Profiles)
-- [Standard devnet](https://github.com/HyphenTeam/HyphenWallet/wiki/Consensus-Devnet-V2)
 - [Neural proof of work](https://github.com/HyphenTeam/HyphenWallet/wiki/Consensus-Neural-Work)
-- [Historical devnet v1](https://github.com/HyphenTeam/HyphenWallet/wiki/Consensus-Devnet-V1)
-- [Witness inventory and fork weight](https://github.com/HyphenTeam/HyphenWallet/wiki/Witness-Inventory-Measurements)
+- [HYN3 signatures, wallet migration and block coordinates](https://github.com/HyphenTeam/HyphenWallet/wiki/HYN3-Identity-and-Recovery)
 - [Conditional offline payments](https://github.com/HyphenTeam/HyphenWallet/wiki/Offline-Payments)
 
 ### Node operations

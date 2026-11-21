@@ -1,10 +1,10 @@
 [
   "Architecture-Mempool.md",
   "Architecture-Repository-Boundaries.md",
-  "Consensus-Devnet-V1.md",
-  "Consensus-Devnet-V2.md",
   "Consensus-Neural-Work.md",
   "Consensus-Profiles.md",
+  "HYN3-Algorithm-Audit.md",
+  "HYN3-Identity-and-Recovery.md",
   "Home.md",
   "Offline-Payments.md",
   "Operations-Deploy-Linux.md",
@@ -28,7 +28,6 @@
   "Security-Cryptographic-Activation-Gates.md",
   "Security-Peer-Policy.md",
   "Whitepaper.md",
-  "Witness-Inventory-Measurements.md",
   "_Footer.md",
   "_Sidebar.md"
 ]

@@ -3,7 +3,7 @@
 HyphenWallet derives receiving addresses from a recovery phrase and password. It connects to a Hyphen node to scan the chain, identify spendable outputs and check payment confirmations.
 
 - [Recovery, scanning and confirmation](https://github.com/HyphenTeam/HyphenWallet/wiki/Operations#recovery-scanning-and-confirmation) explains how to restore the original address and verify a payment against the chain.
-- [Conditional offline payments](https://github.com/HyphenTeam/HyphenWallet/wiki/Operations#conditional-offline-payments) covers reserve funding, offline receipts and settlement on `offline-devnet`.
+- [Conditional offline payments](https://github.com/HyphenTeam/HyphenWallet/wiki/Operations#conditional-offline-payments) covers reserve funding, offline receipts and settlement on `neural-devnet`.
 - [Single-output disclosure](https://github.com/HyphenTeam/HyphenWallet/wiki/Operations#single-output-disclosure) describes the ownership and amount proofs available for an individual output.
 - [Shared pool payout agent](https://github.com/HyphenTeam/HyphenWallet/wiki/Operations#shared-pool-payout-agent) and [builds and compatibility](https://github.com/HyphenTeam/HyphenWallet/wiki/Operations#builds-and-compatibility) cover service configuration and supported builds.
 
